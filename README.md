@@ -1,4 +1,3 @@
-
 # Blockchain-Based Academic Certificate Verification System
 
 ## Project Overview
